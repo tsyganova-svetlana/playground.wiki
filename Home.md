@@ -13,6 +13,12 @@ https://github.com/tsyganova-svetlana/playground/wiki/Text-recognition
 MOT metrics explained:
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.367.6279&rep=rep1&type=pdf
 
+4) Object detection:
+
+fpn (Feature pyramid networks):
+https://arxiv.org/pdf/1612.03144.pdf
+
+
 https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
 
 ## Utils
