@@ -3,6 +3,9 @@ Welcome to the playground wiki!
 There are some good links:
 
 ## Articles
+1) Text recognition:
+https://github.com/tsyganova-svetlana/playground/wiki/Text-recognition
+
 
 https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
 
