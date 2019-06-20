@@ -18,7 +18,10 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.367.6279&rep=rep1&type=
 fpn (Feature pyramid networks):
 https://arxiv.org/pdf/1612.03144.pdf
 
+map explanation:
+https://medium.com/@jonathan_hui/map-mean-average-precision-for-object-detection-45c121a31173
 
+Evaluation Metrics - RDD-based API:
 https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
 
 ## Utils
