@@ -2,6 +2,10 @@ Welcome to the playground wiki!
 
 There are some good links:
 
+## Articles
+
+https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
+
 ## Utils
 
 1) Data augmentation library (install with pip): 
