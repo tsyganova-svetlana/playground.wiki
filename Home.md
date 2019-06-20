@@ -8,6 +8,10 @@ https://github.com/tsyganova-svetlana/playground/wiki/Text-recognition
 
 2) Text detection: https://github.com/tsyganova-svetlana/playground/wiki/Text-recognition
 
+3) Object tracking:
+
+MOT metrics explained:
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.367.6279&rep=rep1&type=pdf
 
 https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
 
@@ -16,3 +20,14 @@ https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
 1) Data augmentation library (install with pip): 
 
 `https://github.com/albu/albumentations#documentation`
+
+## ToREAD
+
+1) Soft NMS:
+https://arxiv.org/pdf/1704.04503.pdf
+
+2) Random Erasing Data Augmentation:
+https://arxiv.org/pdf/1708.04896.pdf
+
+3) Hyperparams optimisation:
+https://arxiv.org/pdf/1803.09820.pdf
