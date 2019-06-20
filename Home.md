@@ -6,6 +6,8 @@ There are some good links:
 1) Text recognition:
 https://github.com/tsyganova-svetlana/playground/wiki/Text-recognition
 
+2) Text detection:
+
 
 https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
 
