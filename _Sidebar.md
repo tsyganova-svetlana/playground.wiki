@@ -1,0 +1,2 @@
+Home
+Text recognition
