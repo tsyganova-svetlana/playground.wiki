@@ -47,3 +47,6 @@ https://machinelearningmastery.com/keras-functional-api-deep-learning/
 
 5) здесь хорошо расписаны символы (можно взять одну из задач собеседования и запустить):
 https://towardsdatascience.com/one-shot-learning-with-siamese-networks-using-keras-17f34e75bb3d
+
+6) TTA:
+https://towardsdatascience.com/test-time-augmentation-tta-and-how-to-perform-it-with-keras-4ac19b67fb4d
