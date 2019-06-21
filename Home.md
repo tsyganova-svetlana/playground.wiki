@@ -41,6 +41,9 @@ https://arxiv.org/pdf/1708.04896.pdf
 3) Hyperparams optimisation:
 https://arxiv.org/pdf/1803.09820.pdf
 
+3) Cyclical learning rate:
+https://arxiv.org/abs/1506.01186
+
 4) Здесь хорошо рассказывается про Keras (взят пример для сиамской модели)
 
 https://habr.com/ru/company/ods/blog/325432/
