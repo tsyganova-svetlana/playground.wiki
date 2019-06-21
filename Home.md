@@ -44,6 +44,9 @@ https://arxiv.org/pdf/1803.09820.pdf
 4) Здесь хорошо рассказывается про Keras (взят пример для сиамской модели)
 https://habr.com/ru/company/ods/blog/325432/
 https://machinelearningmastery.com/keras-functional-api-deep-learning/
+(triplet loss)
+https://github.com/KinWaiCheuk/Triplet-net-keras/blob/master/Triplet%20NN%20Test%20on%20MNIST.ipynb
+about triplet loss: https://towardsdatascience.com/lossless-triplet-loss-7e932f990b24
 
 5) здесь хорошо расписаны символы (можно взять одну из задач собеседования и запустить):
 https://towardsdatascience.com/one-shot-learning-with-siamese-networks-using-keras-17f34e75bb3d
