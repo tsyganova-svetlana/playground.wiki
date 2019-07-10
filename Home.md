@@ -1,6 +1,7 @@
 Welcome to the playground wiki!
 
 There are some good links:
+http://hagan.okstate.edu/NNDesign.pdf#page=469
 
 ## Articles
 1) Text recognition:
